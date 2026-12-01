@@ -1,6 +1,6 @@
 # TV probe
 
-A measurement tool to test on the real TV what the browser can do (codecs, HDR, HLS playback, key codes), and whether a public https page may reach a server on the home network. Plan: `../docs/superpowers/plans/2026-11-22-tv-probe.md`.
+A measurement tool to test on the real TV what the browser can do (codecs, HDR, HLS playback, key codes), and whether a public https page may reach a server on the home network.
 
 ## TV
 
